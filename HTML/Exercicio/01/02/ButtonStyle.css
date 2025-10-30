@@ -1,0 +1,18 @@
+button{
+    padding: 13px;
+    color: white;
+    border: 10px;
+    border-color: black;
+}
+
+.verde{
+    background-color: green;
+}
+
+.vermelho{
+    background-color: red;
+}
+
+.azul{
+    background-color: blue;
+}

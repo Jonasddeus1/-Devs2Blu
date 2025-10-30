@@ -21,7 +21,7 @@ namespace PetShoes.Controllers
         }
 
         [HttpPost("")]
-        public int PostAnimais(AnimalRequestModel animalRequest)
+        public int PostAnimal(AnimalRequestModel animalRequest)
         {
             var animal = animalRequest.GetEntidade();
             animal.Save();
@@ -53,7 +53,6 @@ namespace PetShoes.Controllers
                 animal.Save();
                 return new AnimalResponseModel(animal);
             }
-
         }
 
         [HttpDelete("{id}")]
